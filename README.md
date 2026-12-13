@@ -26,3 +26,7 @@ automatically.
 
 The compose setup is intended for local development. Do not expose it directly
 to the internet.
+
+This Compose project creates its own PostgreSQL and filestore volumes. It will
+not show databases stored by another Odoo Compose project; use that project's
+Odoo URL to access its existing databases.
