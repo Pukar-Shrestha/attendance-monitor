@@ -20,7 +20,7 @@ $env:ODOO_ADMIN_PASSWORD = "choose-an-odoo-master-password"
 docker compose up -d
 ```
 
-Open `http://localhost:8069`, create a database, and install **Staff Attendance
+Open `http://localhost:8070`, create a database, and install **Staff Attendance
 Monitor** from the Apps screen. The compose file mounts the addon directory
 automatically.
 
